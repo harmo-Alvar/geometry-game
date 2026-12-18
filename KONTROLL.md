@@ -14,4 +14,4 @@ CI tuvastab süntaksivigu (kood ei lähe käima) ja käitusaegseid vigu (program
 2. Milliseid vigu meie CI veel ei tuvasta?
 CI ei tuvasta loogikavigu, sest programm töötab tehniliselt ilusti, kuigi annab vale tulemuse.
 3. Miks on vaja üksusteste?
-1. Üksusteste on vaja selleks, et kontrollida, kas programm arvutab õigeid vastuseid, ning et uus kood ei lõhuks vana koodi ära.
+Üksusteste on vaja selleks, et kontrollida, kas programm arvutab õigeid vastuseid, ning et uus kood ei lõhuks vana koodi ära.
